@@ -11,14 +11,14 @@ Clone the repo from VSO:
 
     Install dependencies by use the script (need sudo):
 
-    ./maint/script/install_dependency.sh
+    `./maint/script/install_dependency.sh`
 
 2. Use cmake to config and build:
 
-    mkdir build && cd build && cmake .. && make -j6
+    `mkdir build && cd build && cmake .. && make -j6`
 3. Use nnfusion CLI:
 
-    Nnfusion CLI could be installed in system by make install, or use ./build/src/tools/nnfusion/nnfusion instead.
+    Nnfusion CLI could be installed in system by make install, or use `./build/src/tools/nnfusion/nnfusion` instead.
 4. Run test:
 
     Please see E2E Testing Tool.
@@ -28,10 +28,10 @@ Clone the repo from VSO:
 1. Install Docker:
 
     Make sure the docker is installed (latest is recommanded).
-    The script ./maint/script/install_nvidia_docker is to install nvidia_docker in system if possible.
+    The script `./maint/script/install_nvidia_docker` is to install nvidia_docker in system if possible.
 2. Build container:
 
-    Use ./maint/script/build_containers.sh to build image for test/dev, this script will build the image only if you have the device installed on board.
+    Use `./maint/script/build_containers.sh` to build image for test/dev, this script will build the image only if you have the device installed on board.
 
     | Name |Based image  | Device |
     |--|--|--|
@@ -41,13 +41,13 @@ Clone the repo from VSO:
 
    You can build a container use the image above and work inside your container. An example script is here: 
 
-   **./maint/script/open_docker_for_development.sh**
+   `./maint/script/open_docker_for_development.sh`
 
    This script will not install any dependency in your native system, and it will map your repo into "/nnfusion"
 
 3. Run test:
 
-    Use ./maint/script/test.sh to test the branch you working on insider containers.
+    Use `./maint/script/test.sh` to test the branch you working on insider containers.
 
     The default test.sh is to test ROCM/CUDA with some naïve tests, please see here E2E Testing Tool.
 
