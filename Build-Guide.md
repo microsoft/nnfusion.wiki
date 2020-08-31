@@ -1,8 +1,8 @@
 This guide is tested under Ubuntu 16.04 & 18.04, with or without Nvidia/AMD GPU installed.
 
-Clone the repo from VSO:
+Clone a copy of the repo:
 
-	git clone https://sysdnn.visualstudio.com/NNFusion/_git/NNFusion --branch wenxh/opensource --single-branch
+	git clone https://github.com/microsoft/nnfusion.git
 
 ## In native:
 
