@@ -1,4 +1,3 @@
-# End-to-end Test
 The new e2e testing tool is targeting easy usage and could be easily extented.
 
 The tool is located at (source code repo)/test/nnfusion/script/e2e_test.py.
