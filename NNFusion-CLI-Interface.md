@@ -1,4 +1,3 @@
-# NNFusion CLI Interface
 ## How to add a new flag
 
 	1. Include the object into your cmake command: 
