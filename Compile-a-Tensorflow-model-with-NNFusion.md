@@ -1,4 +1,3 @@
-# Compile a Tensorflow model with NNFusion
 Commit: releases/nnfusion-V0.1 - 1a4fc2d68e1ee07edfc57f7d01695848ab58889c
 or
 Latest commit at: nnfusion_backend branch.
