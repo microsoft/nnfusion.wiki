@@ -1,4 +1,3 @@
-# Build Guide
 This guide is tested under Ubuntu 16.04 & 18.04, with or without Nvidia/AMD GPU installed.
 
 Clone the repo from VSO:
