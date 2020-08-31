@@ -1,7 +1,5 @@
 Commit: releases/nnfusion-V0.1 - 1a4fc2d68e1ee07edfc57f7d01695848ab58889c
 
-# Error and Logging Guide
-
 ## Error Handling
 Some common errors have been wrapped in "nnfusion/util/errors.hpp", you can use them by throw these wrapping errors, please do not throw unwrapped errors directly in our code, if there are some errors unsupported, you can add them in "nnfusion/util/errors.hpp";
 	
