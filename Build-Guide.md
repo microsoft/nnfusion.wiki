@@ -20,7 +20,7 @@ Clone the repo from VSO:
     Nnfusion CLI could be installed in system by make install, or use `./build/src/tools/nnfusion/nnfusion` instead.
 4. Run test:
 
-    Please see E2E Testing Tool.
+    Please see [End to end Test](https://github.com/microsoft/nnfusion/wiki/End-to-end-Test).
 
 ## In docker:
 
