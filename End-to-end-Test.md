@@ -8,7 +8,7 @@ Execution in native enviroment:
 
    Download all the models & test description JSON's:
 
-   ./maint/script/download_models.sh
+   `./maint/script/download_models.sh`
 		
    This file will use "rsync" to pull all the models from our shared file server(srgssd-19): You can add test cases to (nnfusion file share)/pipline/models/ , from where is the test cases were copied. Copy your publickey to (nnfusion file share)/.ssh/authorized_keys for passwordless access.
 	
@@ -47,7 +47,7 @@ Execution in native enviroment:
 	
 3. Add test cases:
 
-   After run "download_models.h", a folder named "models" is created and all the required models are downloaded inside this folder.  
+   After run `download_models.h`, a folder named "models" is created and all the required models are downloaded inside this folder.  
 	
    A test config can be added and loaded by default test run under the folder (source root)/test/nnfusion/scripts/testcase_configs.
 	 
@@ -78,12 +78,12 @@ Execution in native enviroment:
 
    a. Using config.json
 
-      python ./test/nnfusion/script/e2e_test.py "path to config.json"
+      `python ./test/nnfusion/script/e2e_test.py "path to config.json"`
       If the config file is not specified, the default config will be applied.
 		
    b. Use parameter
 
-      python  ./test/nnfusion/script/e2e_test.py "path to models folder" "path to nnfusion cli"
+      `python  ./test/nnfusion/script/e2e_test.py "path to models folder" "path to nnfusion cli"`
       This will use default config and load test from the models folder, compiling models use the nnfusion cli specified.
 		
 5. Get result:
