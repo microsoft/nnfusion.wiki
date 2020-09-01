@@ -4,12 +4,6 @@ The coding style NNFUSION use is LLVM style. It's recorded in $(nnfusion_root)/.
 Install clang-format with 3.9: `sudo apt-get install clang-format-3.9`.   
 Use  `cd maint && bash ./apply-code-format.sh` or `make style` to apply coding style.
 
-## Document Guide
-Please enable docs when cmaking by adding  "-DNNFUSION_BUILD_DOCS=ON".  
-Insde the build root folder, use this command to generate document:  
-`make docs`  
-The documents are located at "(build root)/doc/doxygen/html";
-
 ### How to write comment  
 The documents will be mainly based on Doxygen Style comment in source code, which is documented [here](http://www.doxygen.nl/manual/index.html).
 
