@@ -64,7 +64,7 @@
 |-fnum_stream|1|Number of streams.
 |-fnuma_node_num|1|Number of numa_node.
 |-fthread_num_per_node|CPU Cores / numa_node_num|Thread num of per node.
-|-fantares_cpu_server|10.150.145.98:8882|Antares cpu server address and port, format: <ip>:<port>
+|-fantares_cpu_server|10.150.145.98:8882|Antares cpu server address and port, format: \<ip\>:\<port\>
 |-fnum_non_cpu|1|Number of devices.
 |-fkernels_as_files|false|Saving kernels as standalone source code files.
 |-fkernels_files_number|-1|Saving kernels into how many source code files.
