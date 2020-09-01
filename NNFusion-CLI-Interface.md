@@ -30,6 +30,12 @@
 
 
 ## CLI Flags
+### Frontend
+|Name|Default|Message|
+|-|-|-|
+|-format, -f|tensorflow|Model file format (tensorflow(default) or torchscript, onnx)|
+|-params, -p|"##UNSET##"|Model input shape and type, fot torchscript, it's full shape like \"1,1:float;2,3,4,5:double\", for onnx, it's dynamic dim like \"dim1_name:4;dim2_name:128\"|
+
 ### Kernels
 |Name|Default|Message|
 |-|-|-|
@@ -39,7 +45,7 @@
 ### Engine
 |Name|Default|Message|
 |-|-|-|
-|-fdefault_device|CUDA|Choose defualt device from [CUDA, CPU, ROCm] in the codegen.|
+|-fdefault_device|CUDA|Choose defualt device from [CUDA, CPU, ROCm, HLSL] in the codegen.|
 
 ### Utility
 |Name|Default|Message|
@@ -60,17 +66,26 @@
 |-fkernel_tunning|false|Tunning and choose best kernel when do kernel selection.
 |-frt_const_folding|false|Add runtime constant folding.
 |-fmem_trace|false|Record and dump memory trace
-|-fmem_log_path|"memory.log"|The file path of memory log.
+|-fmem_log_path|memory.log|The file path of memory log.
 |-fnum_stream|1|Number of streams.
 |-fnuma_node_num|1|Number of numa_node.
 |-fthread_num_per_node|CPU Cores / numa_node_num|Thread num of per node.
-|-fantares_cpu_server|10.150.145.98:8882|Antares cpu server address and port, format: \<ip\>:\<port\>
+|-fantares_codegen_server|""|Antares codegen server address and port, format: \<ip\>:\<port\>
 |-fnum_non_cpu|1|Number of devices.
 |-fkernels_as_files|false|Saving kernels as standalone source code files.
 |-fkernels_files_number|-1|Saving kernels into how many source code files.
 |-fuse_default_stream|true|Use default stream.
-|-fcuda_init_stream|"default"|The stream of kernels in cuda_init().
-|-fstream_assign_policy|"naive"|Choose stream-assign policy from ["naive", "kernel_prof_based"].
+|-fcuda_init_stream|default|The stream of kernels in cuda_init().
+|-fstream_assign_policy|naive|Choose stream-assign policy from [naive, kernel_prof_based].
+|-fpara_json_file|./para_info.json|Kenel entry parameter info json file.
+|-ftraining_mode|false|Turn on training mode.
+|-fextern_result_memory|false|Model result tensor memory is managed externally.
+|-fenable_kernel_profiling|false|Profile kernel time cost.
+|-fmerge_prof_compiling|false|
+|-fautodiff|false|Add backward graph.
+|-fantares_mode|false|Enable antares mode.
+|-fcse|true|Common subexpression elimination.
+|-fpattern_substitution|true|Substitute listed patterns with more efficient implementations.
 
 
 
