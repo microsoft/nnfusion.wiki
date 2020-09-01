@@ -1,6 +1,6 @@
 The new e2e testing tool is targeting easy usage and could be easily extented.
 
-The tool is located at `(source code repo)/test/nnfusion/script/e2e_test.py`.
+The tool is located at "(source code repo)/test/nnfusion/script/e2e_test.py".
 
 Execution in native enviroment:
 
@@ -10,11 +10,11 @@ Execution in native enviroment:
 
    `./maint/script/download_models.sh`
 		
-   This file will use "rsync" to pull all the models from our shared file server(srgssd-19): You can add test cases to `(nnfusion file share)/pipline/models/` , from where is the test cases were copied. Copy your publickey to `(nnfusion file share)/.ssh/authorized_keys` for passwordless access.
+   This file will use "rsync" to pull all the models from our shared file server(srgssd-19): You can add test cases to "(nnfusion file share)/pipline/models/" , from where is the test cases were copied. Copy your publickey to "(nnfusion file share)/.ssh/authorized_keys" for passwordless access.
 	
 **2. Write a config to guide your test:**
 
-   A basic config file is located at `./test/nnfusion/script/config.json`:
+   A basic config file is located at "./test/nnfusion/script/config.json":
 
 ```json
 {
@@ -49,7 +49,7 @@ Execution in native enviroment:
 
    After run `download_models.h`, a folder named "models" is created and all the required models are downloaded inside this folder.  
 	
-   A test config can be added and loaded by default test run under the folder `(source root)/test/nnfusion/scripts/testcase_configs`.
+   A test config can be added and loaded by default test run under the folder "(source root)/test/nnfusion/scripts/testcase_configs".
 	 
    A  test config is shown here:
 
@@ -70,7 +70,7 @@ Execution in native enviroment:
 }
 ```
  
-   This is a naïve test which only compare outputs as strings. You can see the tag(group) it has is "correctness". And the type is naïve_case_single_line, which is located at `./test/nnfusion/script/testcases/naïve_cases.py`. You can add more test case classes like performance test in here. And the file name should be where the model file located, which is `(source root)/naïve_tests/frozen_random-weights_bert_large.pb`.
+   This is a naïve test which only compare outputs as strings. You can see the tag(group) it has is "correctness". And the type is naïve_case_single_line, which is located at "./test/nnfusion/script/testcases/naïve_cases.py". You can add more test case classes like performance test in here. And the file name should be where the model file located, which is "(source root)/naïve_tests/frozen_random-weights_bert_large.pb".
 	
 **4. Run the test:**
 
