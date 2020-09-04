@@ -1,17 +1,17 @@
-# Compile a Tensorflow model
+## Compile a Tensorflow model
 Tested: WSL on Windows 10
 
-## Build from source code
+### Build from source code
 Please refer [Build Guide](https://github.com/microsoft/nnfusion/wiki/Build-Guide).
 
-##  Download an example frozen_graph
+###  Download an example frozen_graph
 We will use [Inception V3](https://microsoftapc-my.sharepoint.com/:u:/g/personal/wenxh_microsoft_com/EdO3tU3n02JCkNwUMFwBgSABTD0FJ-hYrTX8987844OEpg?e=DsXDVw) for example.
 
 ```python
 !ls frozen_inception3_infer_batch_1.pb
 ```
 
-## Compile model with NNFusion
+### Compile model with NNFusion
 
 
 ```python
@@ -23,7 +23,7 @@ In case you are using GPU by default we don't support(sm60 and sm61 by default),
 
 We compile source code default by CUDA10, which is located at "nnfusion_rt/cuda_codegen" within same folder of this notebook.
 
-# Build and run compiled model
+## Build and run compiled model
 This *required* CUDA environment in native system.
 
 
