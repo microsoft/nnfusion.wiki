@@ -18,6 +18,7 @@ And if your are not, you can also do
    4. Run maint/script/apply_code_style.sh
    5. Run maint/script/test.sh
    6. Submit your PR with the branch in your repo
+   7. Due to security reasons, your PR will not be checked automatically, thus you need to notify or wait a project member to comment "/AzurePipelines run" on your pull request
 
 Here is an example to illustrate what the PR should looks like: [PR#10](https://github.com/microsoft/nnfusion/pull/10).
 
