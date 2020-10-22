@@ -1,5 +1,4 @@
 ## Compile a Tensorflow model
-Tested: WSL on Windows 10
 
 ### Build from source code
 Please refer [Build Guide](https://github.com/microsoft/nnfusion/wiki/Build-Guide).
