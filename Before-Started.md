@@ -1,5 +1,3 @@
-# Before Started
-
 Below figures show the required dependencies, as well as recommended versions of operating systems, runtime and supported hardware.
 
 Please make sure the lib version or OS version is correct. 
