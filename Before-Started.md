@@ -57,4 +57,4 @@ Please make sure the lib version or OS version is correct.
 | AMD Vega 20         |
 
 After you check all the dependencies, versions of OS and etc. You are ready to use NNFusion to compile your model.
-Refer to [Quick Start](https://github.com/microsoft/nnfusion/wiki/Compile-a-Tensorflow-model-with-NNFusion)to get started.
+Refer to [Quick Start](https://github.com/microsoft/nnfusion/wiki/Compile-a-Tensorflow-model-with-NNFusion) to get started.
