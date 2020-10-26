@@ -26,9 +26,9 @@ We will use docker to build NNFusion.
 
    use `./maint/script/build_container.sh` to build docker image. 
 
-   ##### We then use the example script `./maint/script/open_docker_for_development.sh` build a container using the imcd age.
+   ##### We then use the example script `./maint/script/open_docker_for_development.sh` build a container using the image.
 
-   If error occurs when running the `open_docker_for_development.sh`, try yo use `sudo` execute the command. 
+   If error occurs when running the `open_docker_for_development.sh`, try to use `sudo` execute the command. 
 
 This script will not install any dependency in your native system, and it will map your repo into `/nnfusion`.
 
